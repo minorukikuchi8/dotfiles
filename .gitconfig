@@ -1,0 +1,7 @@
+[user]
+	name = Minoru Kikuchi
+	email = minorukikuchi8@gmail.com
+[init]
+	defaultBranch = main
+[credential]
+	helper = store
