@@ -11,6 +11,7 @@ TARGETS=(
     ".config/xfce4"
     ".config/Thunar"
     ".config/fcitx5"
+    ".config/fontconfig"
 )
 
 for target in "${TARGETS[@]}"; do
