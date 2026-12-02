@@ -29,4 +29,4 @@ for target in "${TARGETS[@]}"; do
     echo "Linked: $target"
 done
 
-echo "Done!"
+echo "Done"
