@@ -21,8 +21,11 @@ for target in "${TARGETS[@]}"; do
     # リンク先の親フォルダがなければ作る
     mkdir -p "$(dirname "$dest")"
 
-    # シンボリックリンクを作成（上書き）
-    ln -snf "$src" "$dest"
+    # 既存のファイル・フォルダがあれば削除
+    rm -rf "$dest"
+
+    # シンボリックリンクを作成
+    ln -s "$src" "$dest"
     echo "Linked: $target"
 done
 
