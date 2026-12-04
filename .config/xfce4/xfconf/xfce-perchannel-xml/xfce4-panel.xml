@@ -60,6 +60,8 @@
       <property name="position-categories-alternate" type="bool" value="true"/>
       <property name="default-category" type="int" value="1"/>
       <property name="recent" type="array">
+        <value type="string" value="firefox-esr.desktop"/>
+        <value type="string" value="xfce4-terminal.desktop"/>
         <value type="string" value="thunar.desktop"/>
         <value type="string" value="spotify.desktop"/>
       </property>
